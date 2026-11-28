@@ -1,0 +1,8 @@
+fonttools[woff,unicode]==4.69.1
+skia-pathops==0.9.2
+numpy==2.5.5
+uharfbuzz==0.57.0
+freetype-py==2.5.1
+Pillow==13.0.0
+ttfautohint-py==0.6.1
+reportlab==5.1.2

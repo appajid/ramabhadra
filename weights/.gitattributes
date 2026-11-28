@@ -1,0 +1,5 @@
+# binary files: never convert line endings
+*.pdf binary
+*.ttf binary
+*.otf binary
+*.woff2 binary
