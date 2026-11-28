@@ -1,0 +1,9 @@
+.venv/
+build/
+__pycache__/
+*.pyc
+reference/
+# build output is not committed while the weight names are provisional
+families/*/fonts/
+families/*/proofs/
+families/*/BUILD-REPORT.md

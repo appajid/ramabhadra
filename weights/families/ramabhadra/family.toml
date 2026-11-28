@@ -1,0 +1,70 @@
+# Ramabhadra with additional weights.
+# Built by (from weights/): .venv\Scripts\python -I scripts\build_family.py families\ramabhadra
+# PROVISIONAL weight names: the published style is kept as it is; the final names and weight values
+# of the new styles are still to be agreed.
+
+[family]
+name = "Ramabhadra"
+ps_name = "Ramabhadra"
+version = "1.100"
+vendor = "GPK "
+manufacturer = "Andhrapradesh Society for Knowledge Networks"
+designer = "Purushoth Kumar Guthula; additional weights: Rajesh Yukta"
+url = "https://github.com/appajid/ramabhadra"
+copyright = """Copyright (c) 2012 Andhra Pradesh Society for Knowledge Networks (fonts.siliconandhra.org). Digitized data copyright (c) 2010-2012 Google Corporation. Copyright (c) 2026 Rajesh Yukta (RAi Works) (additional weights)."""
+description = "Ramabhadra in more weights. The lighter weights are derived from the original outlines by proportional stroke thinning."
+
+[source]
+file = "source/upstream/Ramabhadra-Regular.ttf"
+sha256 = "68c57789cdf358d70fa7f1fba7f9b93a09541018278dc2fdd98ab82d14a8ffad"
+origin = "https://github.com/google/fonts/tree/a9ab23a9f1149c6f6524ce4db6f24f9bf2a95389/ofl/ramabhadra"
+# The upstream file is named Regular but its strokes measure as a Bold.
+weight = 700
+
+[calibration]
+# letters used to measure strokes, widths and heights: Telugu vowels and consonants
+codepoints = [[0x0C05, 0x0C14], [0x0C15, 0x0C39]]
+# thickness cap (font units): no stroke is treated as thicker than this
+rho_cap = 60.0
+# share of the height lost to thinning that the body zone gets back
+top_keep = 0.6
+
+# Targets are ratios to the source (= Bold 700), measured on the
+# reference families Hind Guntur and Noto Sans Telugu (scripts/calibrate.py):
+# stroke = 2*area/perimeter, width = ink width.
+[[weight]]
+value = 300
+stroke = 0.465
+width = 0.84
+
+[[weight]]
+value = 400
+stroke = 0.63
+width = 0.88
+
+[[weight]]
+value = 500
+stroke = 0.74
+width = 0.92
+
+[[weight]]
+value = 600
+stroke = 0.865
+width = 0.958
+
+[hinting]
+# same settings the upstream file was hinted with
+hinting_range_min = 7
+hinting_range_max = 28
+hinting_limit = 50
+increase_x_height = 13
+default_script = "telu"
+fallback_script = "telu"
+
+[prepare.close]
+# Glyphs whose parts meet only at points: closed with this radius (font units)
+# before thinning, so the joint thins as one stroke. Derived weights only.
+# U0C1B_U0C4D (cha below-base form): its tail touches the bowls at two corners
+# around a small white triangle; radius 14 fills the triangle.
+"U0C1B_U0C4D" = 14.0
+"U0C1B_U0C4D.blws" = 14.0
