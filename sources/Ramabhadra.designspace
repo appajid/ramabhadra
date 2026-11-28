@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="400" default="400">
+      <map input="100" output="46.5"/>
+      <map input="200" output="63"/>
+      <map input="300" output="80"/>
+      <map input="400" output="100"/>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="Ramabhadra-Thin.ufo" familyname="Ramabhadra" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="46.5"/>
+      </location>
+    </source>
+    <source filename="Ramabhadra-Regular.ufo" familyname="Ramabhadra" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Ramabhadra" stylename="Thin" filename="instances/Ramabhadra-Thin.ufo" postscriptfontname="Ramabhadra-Thin">
+      <location>
+        <dimension name="Weight" xvalue="46.5"/>
+      </location>
+    </instance>
+    <instance familyname="Ramabhadra" stylename="ExtraLight" filename="instances/Ramabhadra-ExtraLight.ufo" postscriptfontname="Ramabhadra-ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="63"/>
+      </location>
+    </instance>
+    <instance familyname="Ramabhadra" stylename="Light" filename="instances/Ramabhadra-Light.ufo" postscriptfontname="Ramabhadra-Light">
+      <location>
+        <dimension name="Weight" xvalue="80"/>
+      </location>
+    </instance>
+    <instance familyname="Ramabhadra" stylename="Regular" filename="instances/Ramabhadra-Regular.ufo" postscriptfontname="Ramabhadra-Regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

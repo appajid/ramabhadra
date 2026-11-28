@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="U0C27_U0C4D_U0C30_U0C40" format="2">
+  <advance width="431"/>
+  <outline>
+    <contour>
+      <point x="176" y="401" type="qcurve"/>
+      <point x="133" y="440"/>
+      <point x="133" y="492" type="qcurve"/>
+      <point x="136" y="559"/>
+      <point x="186" y="561" type="qcurve"/>
+      <point x="208" y="561"/>
+      <point x="234" y="525"/>
+      <point x="234" y="501" type="qcurve"/>
+      <point x="234" y="501" type="line"/>
+      <point x="234" y="504" type="line"/>
+      <point x="265" y="505" type="line"/>
+      <point x="265" y="494"/>
+      <point x="265" y="505" type="qcurve"/>
+      <point x="265" y="541"/>
+      <point x="224" y="592"/>
+      <point x="152" y="592"/>
+      <point x="102" y="539"/>
+      <point x="102" y="444"/>
+      <point x="125" y="417" type="qcurve"/>
+      <point x="119" y="387" type="line"/>
+      <point x="88" y="375"/>
+      <point x="67" y="330"/>
+      <point x="67" y="286"/>
+      <point x="91" y="250" type="qcurve"/>
+      <point x="88" y="227" type="line"/>
+      <point x="36" y="169"/>
+      <point x="36" y="71"/>
+      <point x="86" y="-1"/>
+      <point x="128" y="-1" type="qcurve"/>
+      <point x="158" y="-1"/>
+      <point x="197" y="31" type="qcurve"/>
+      <point x="215" y="35" type="line"/>
+      <point x="247" y="-3"/>
+      <point x="282" y="-3" type="qcurve"/>
+      <point x="308" y="-3"/>
+      <point x="359" y="33"/>
+      <point x="375" y="59" type="qcurve"/>
+      <point x="405" y="110"/>
+      <point x="405" y="181" type="qcurve"/>
+      <point x="405" y="278"/>
+      <point x="310" y="401"/>
+      <point x="228" y="401" type="qcurve"/>
+      <point x="207" y="394"/>
+    </contour>
+    <contour>
+      <point x="201" y="320" type="qcurve"/>
+      <point x="197" y="269"/>
+      <point x="154" y="264" type="qcurve"/>
+      <point x="129" y="261"/>
+      <point x="106" y="296"/>
+      <point x="106" y="320" type="qcurve"/>
+      <point x="114" y="368"/>
+      <point x="154" y="376" type="qcurve"/>
+      <point x="172" y="370"/>
+      <point x="201" y="350"/>
+    </contour>
+    <contour>
+      <point x="373" y="184" type="qcurve"/>
+      <point x="373" y="157"/>
+      <point x="369" y="139" type="qcurve"/>
+      <point x="343" y="40"/>
+      <point x="291" y="38" type="qcurve"/>
+      <point x="245" y="40"/>
+      <point x="230" y="93" type="qcurve"/>
+      <point x="233" y="100"/>
+      <point x="231" y="114" type="qcurve"/>
+      <point x="199" y="114" type="line"/>
+      <point x="199" y="139"/>
+      <point x="199" y="114" type="qcurve"/>
+      <point x="194" y="45"/>
+      <point x="136" y="40" type="qcurve"/>
+      <point x="76" y="40"/>
+      <point x="76" y="131" type="qcurve"/>
+      <point x="81" y="189"/>
+      <point x="125" y="228" type="qcurve"/>
+      <point x="178" y="228"/>
+      <point x="198" y="249" type="qcurve"/>
+      <point x="239" y="286"/>
+      <point x="233" y="362" type="qcurve"/>
+      <point x="304" y="367"/>
+      <point x="338" y="313" type="qcurve"/>
+      <point x="373" y="263"/>
+    </contour>
+    <contour>
+      <point x="223" y="-92" type="line"/>
+      <point x="223" y="-50" type="line"/>
+      <point x="186" y="-50" type="line"/>
+      <point x="186" y="-92" type="line"/>
+    </contour>
+    <contour>
+      <point x="426" y="-54" type="qcurve"/>
+      <point x="391" y="-54" type="line"/>
+      <point x="376" y="-94"/>
+      <point x="278" y="-162"/>
+      <point x="162" y="-162"/>
+      <point x="63" y="-91"/>
+      <point x="51" y="-54" type="qcurve"/>
+      <point x="17" y="-54" type="line"/>
+      <point x="31" y="-93"/>
+      <point x="75" y="-133" type="qcurve"/>
+      <point x="121" y="-166"/>
+      <point x="135" y="-172" type="qcurve"/>
+      <point x="168" y="-189"/>
+      <point x="269" y="-189"/>
+      <point x="304" y="-174" type="qcurve"/>
+      <point x="325" y="-164"/>
+      <point x="411" y="-95"/>
+    </contour>
+  </outline>
+</glyph>

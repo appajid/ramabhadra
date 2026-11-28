@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="U0C15_U0C4D_U0C37_U0C4D_U0C30_U" format="2">
+  <advance width="275"/>
+  <outline>
+    <contour>
+      <point x="32" y="-12" type="line"/>
+      <point x="218" y="-12" type="line"/>
+      <point x="218" y="549" type="line"/>
+      <point x="32" y="549" type="line"/>
+    </contour>
+    <contour>
+      <point x="44" y="-1" type="line"/>
+      <point x="44" y="539" type="line"/>
+      <point x="207" y="539" type="line"/>
+      <point x="207" y="-1" type="line"/>
+    </contour>
+  </outline>
+</glyph>

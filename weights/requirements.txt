@@ -6,3 +6,4 @@ freetype-py==2.5.1
 Pillow==13.0.0
 ttfautohint-py==0.6.1
 reportlab==5.1.2
+ufoLib2==0.19.1

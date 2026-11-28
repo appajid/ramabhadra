@@ -1,0 +1,12 @@
+sources:
+  - Ramabhadra.designspace
+familyName: Ramabhadra
+outputDir: "../fonts"
+buildVariable: true
+buildStatic: true
+buildOTF: false
+buildWebfont: false
+autohintTTF: true
+ttfaUseScript: true
+removeOutlineOverlaps: true
+extraStaticFontmakeArgs: "--overlaps-backend pathops"

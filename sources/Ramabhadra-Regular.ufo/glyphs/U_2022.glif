@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="U2022" format="2">
+  <advance width="290"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="264" y="274" type="qcurve"/>
+      <point x="264" y="323"/>
+      <point x="193" y="393"/>
+      <point x="144" y="393" type="qcurve"/>
+      <point x="96" y="393"/>
+      <point x="26" y="323"/>
+      <point x="26" y="274" type="qcurve"/>
+      <point x="26" y="225"/>
+      <point x="96" y="154"/>
+      <point x="144" y="154" type="qcurve"/>
+      <point x="193" y="154"/>
+      <point x="264" y="225"/>
+    </contour>
+  </outline>
+</glyph>
