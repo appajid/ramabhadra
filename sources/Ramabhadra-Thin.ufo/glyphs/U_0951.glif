@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="U0951" format="2">
+  <unicode hex="0951"/>
+  <outline>
+    <contour>
+      <point x="-164" y="776" type="line"/>
+      <point x="-164" y="1093" type="line"/>
+      <point x="-186" y="1093" type="line"/>
+      <point x="-186" y="776" type="line"/>
+    </contour>
+    <contour>
+      <point x="-176" y="678" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -164,26 +164,40 @@ def new_page(c, size, title, family, page):
 
 
 def main() -> None:
+    """preview_pdf.py FAMILY_DIR [FONTS_DIR STYLES OUT_PDF]
+
+    With only FAMILY_DIR: the derived statics of families/<f>/fonts/ttf beside the published
+    original, labelled neutrally. With FONTS_DIR and STYLES (comma list, lightest first, the
+    last = the published design): fonts built from the sources, labelled by style name.
+    """
     fam_dir = Path(sys.argv[1]).resolve()
     cfg = tomllib.loads((fam_dir / "family.toml").read_text(encoding="utf-8"))
     family = cfg["family"]["name"]
-    out = fam_dir / "preview" / f"{family}-weights-preview.pdf"
+    out = Path(sys.argv[4]).resolve() if len(sys.argv) > 4 else fam_dir / "preview" / f"{family}-weights-preview.pdf"
     out.parent.mkdir(parents=True, exist_ok=True)
     c = pdfcanvas.Canvas(str(out), pagesize=LAND)
     c.setTitle(f"{family} - additional weights (preview)")
     c.setAuthor("Rajesh Yukta")
 
-    ttf = fam_dir / "fonts" / "ttf"
-    styles = ["Light", "Regular", "Medium", "SemiBold"]
     source = fam_dir / cfg["source"]["file"]
     src_stroke = summary(TTFont(source))["stroke"]
     faces = []
-    for i, st in enumerate(styles, 1):
-        f = Face(ttf / f"{cfg['family']['ps_name']}-{st}.ttf", "", c)
-        pct = round(100 * summary(f.tt)["stroke"] / src_stroke)
-        f.label = f"Weight {i} · stroke {pct}%"
-        faces.append(f)
-    faces.append(Face(source, "Original (published)", c))
+    if len(sys.argv) > 3:
+        ttf = Path(sys.argv[2]).resolve()
+        styles = sys.argv[3].split(",")
+        for st in styles:
+            f = Face(ttf / f"{family}-{st}.ttf", "", c)
+            pct = round(100 * summary(f.tt)["stroke"] / src_stroke)
+            f.label = f"{st} · stroke {pct}%" if st != styles[-1] else f"{st} (published design)"
+            faces.append(f)
+    else:
+        ttf = fam_dir / "fonts" / "ttf"
+        for i, st in enumerate(["Light", "Regular", "Medium", "SemiBold"], 1):
+            f = Face(ttf / f"{cfg['family']['ps_name']}-{st}.ttf", "", c)
+            pct = round(100 * summary(f.tt)["stroke"] / src_stroke)
+            f.label = f"Weight {i} · stroke {pct}%"
+            faces.append(f)
+        faces.append(Face(source, "Original (published)", c))
     page = [0]
 
     # 1. cover: a waterfall

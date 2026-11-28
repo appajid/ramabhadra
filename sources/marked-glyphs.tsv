@@ -1,0 +1,72 @@
+glyph	unicode	thin_strength	mark	what to do
+comma	U+002C	1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C14	U+0C14	1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C2D	U+0C2D	1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C33	U+0C33	1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C36	U+0C36	1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C41	U+0C41	1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C3E		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C3F		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1D_U0C40		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1E_U0C40		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C40		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C4A		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F.haln		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C17_U0C4D		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1E_U0C4D		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C17_U0C4D.blws		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1E_U0C4D.blws		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C2D_U0C4D_U0C30		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C33_U0C4D_U0C30		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C36_U0C4D_U0C30		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C4D_U0C30_U0C3E		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C4D_U0C30_U0C3F		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C37_U0C4D_U0C30_U0C3F		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1D_U0C4D_U0C30_U0C40		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1E_U0C4D_U0C30_U0C40		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C4D_U0C30_U0C40		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C37_U0C4D_U0C30_U0C40		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C37_U0C4D_U0C30_U0C46		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C37_U0C4D_U0C30_U0C47		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C4D_U0C30_U0C4A		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C4D_U0C30_U0C4B		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C4D_U0C30_U0C4C		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C1F_U0C4D_U0C30_U0C4D		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C37_U0C4D_U0C30_U0C4D		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C17_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C2D_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C33_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C36_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C17_U0C4D_U0C30_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C2D_U0C4D_U0C30_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C33_U0C4D_U0C30_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C36_U0C4D_U0C30_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C37_U0C4D_U0C30_U0C41		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C17_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C2D_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C33_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C36_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C17_U0C4D_U0C30_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C2D_U0C4D_U0C30_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C33_U0C4D_U0C30_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C36_U0C4D_U0C30_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C37_U0C4D_U0C30_U0C42		1.0	yellow	full weight; remove the tiny speck the thinning left
+U0C18_U0C4D		0.0	red	the original shape (could not be thinned); draw the thin form
+U0C1B_U0C4D		0.0	red	the original shape (could not be thinned); draw the thin form
+U0C18_U0C4D.blws		0.0	red	the original shape (could not be thinned); draw the thin form
+U0C1B_U0C4D.blws		0.0	red	the original shape (could not be thinned); draw the thin form
+U0C16_U0C4D_U0C30_U0C3F		0.0	red	the original shape (could not be thinned); draw the thin form
+U0C59_U0C41.psts		0.2	orange	thinned less than the rest; thin it to match its neighbours
+U0C59_U0C42.psts		0.2	orange	thinned less than the rest; thin it to match its neighbours
+U0C1C_U0C41		0.2	orange	thinned less than the rest; thin it to match its neighbours
+U0C1C_U0C4D_U0C30_U0C41		0.2	orange	thinned less than the rest; thin it to match its neighbours
+U0C1C_U0C42		0.2	orange	thinned less than the rest; thin it to match its neighbours
+U0C1C_U0C4D_U0C30_U0C42		0.2	orange	thinned less than the rest; thin it to match its neighbours
+q	U+0071	0.8	orange	thinned less than the rest; thin it to match its neighbours
+U0C6B	U+0C6B	0.8	orange	thinned less than the rest; thin it to match its neighbours
+U0C37_U0C4D_U0C30_U0C3E		0.8	orange	thinned less than the rest; thin it to match its neighbours
+U0C37_U0C4D_U0C30_U0C4A		0.8	orange	thinned less than the rest; thin it to match its neighbours
+U0C37_U0C4D_U0C30_U0C4B		0.8	orange	thinned less than the rest; thin it to match its neighbours
+U0C37_U0C4D_U0C30_U0C4C		0.8	orange	thinned less than the rest; thin it to match its neighbours
+U0C1C_U0C4D		0.9	orange	thinned less than the rest; thin it to match its neighbours
+U0C1C_U0C4D.blws		0.9	orange	thinned less than the rest; thin it to match its neighbours

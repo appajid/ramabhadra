@@ -1,0 +1,4 @@
+# gftools builder scratch
+sources/build.ninja
+sources/.ninja_log
+sources/instance_ufos/
